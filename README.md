@@ -29,6 +29,7 @@ Use a trailing slash on the project URL (`/RyanHamerly/`). Relative links resolv
 index.html
 .nojekyll
 css/styles.css
+js/boot.js
 js/main.js
 assets/favicon.svg
 assets/certs/          Certification badges (SVG and PNG)
@@ -77,6 +78,12 @@ Public email: ryanthamerly@gmail.com
 LinkedIn: https://www.linkedin.com/in/ryan-hamerly
 
 The phone number is intentionally omitted.
+
+## Security headers
+
+GitHub Pages cannot set custom response headers. The page sets a Content-Security-Policy and a referrer policy with meta tags instead. A meta policy cannot include `frame-ancestors`, `report-uri`, or `sandbox`.
+
+These headers are not settable from the repository: `X-Content-Type-Options`, `X-Frame-Options`, `Permissions-Policy`, `Cross-Origin-Opener-Policy`, and a Content-Security-Policy response header. GitHub Pages already redirects HTTP to HTTPS and sends `Strict-Transport-Security`.
 
 ## Fonts
 
