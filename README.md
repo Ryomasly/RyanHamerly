@@ -49,8 +49,6 @@ Then open `http://127.0.0.1:8765/`.
 
 A+, Network+, and Security+ use the SVG badges in `assets/certs/`. Matching PNGs sit beside them. The page prefers the SVG.
 
-JNCIA-Junos is still a text card. To swap it for an image, put the file at `assets/certs/juniper-jncia-junos.svg` and replace that card’s `.cert-text` block in `index.html` with an `img` pointing at the file. Search `index.html` for the filename.
-
 | Certification | File | On the page now |
 | --- | --- | --- |
 | LPI Linux Essentials | `assets/certs/lpi-linux-essentials.png` | Badge |
@@ -61,7 +59,6 @@ JNCIA-Junos is still a text card. To swap it for an image, put the file at `asse
 | CompTIA IT Operations Specialist (CIOS) | `assets/certs/comptia-cios-it-operations-specialist.png` | Badge |
 | CompTIA Security+ | `assets/certs/comptia-security-plus.svg` | Badge (SVG). PNG also in the folder. |
 | CompTIA Secure Infrastructure Specialist (CSIS) | `assets/certs/comptia-csis-secure-infrastructure-specialist.png` | Badge |
-| Juniper JNCIA-Junos (JN0-106), in progress | `assets/certs/juniper-jncia-junos.svg` | Text card |
 
 ## Swap the resume
 
