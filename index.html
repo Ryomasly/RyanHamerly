@@ -1,215 +1,499 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ryan Hamerly | IT Career</title>
-    <style>
-        /* Accent colors for personality */
-        :root {
-            --accent: #123456;
-            --hover-color: #F4AB6A;
-            --bg-light: #f4f4f4;
-            --text-main: #333;
-            --section-bg: #fff;
-            --section-shadow: rgba(18, 52, 86, 0.1);
-        }
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: var(--bg-light);
-            color: var(--text-main);
-        }
-        header {
-            background: var(--accent);
-            color: #fff;
-            padding: 1em 0;
-            text-align: center;
-        }
-        nav a {
-            color: #fff;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: color 0.3s;
-        }
-        nav a:hover {
-            color: var(--hover-color);
-        }
-        section {
-            padding: 2em;
-            background: var(--section-bg);
-            margin: 20px auto;
-            max-width: 800px;
-            box-shadow: 0px 0px 10px var(--section-shadow);
-            border-radius: 10px;
-        }
-        h2 {
-            color: var(--accent);
-            margin-bottom: 0.5em;
-        }
-        h3 {
-            color: var(--accent);
-            margin-bottom: 0.3em;
-            padding-left: 1em;
-        }
-        ul {
-            list-style-type: disc;
-            padding-left: 4em;
-        }
-        a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-            color: var(--hover-color);
-        }
-        .back-to-top {
-            text-align: center;
-            margin: 20px 0;
-        }
-        .back-to-top a {
-            font-weight: bold;
-            color: var(--accent);
-            transition: color 0.3s;
-        }
-        .back-to-top a:hover {
-            color: var(--hover-color);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#081018">
+  <title>Ryan Hamerly | Network Operations | Aspiring SOC Analyst</title>
+  <meta name="description" content="Ryan Hamerly is a Tier II NOC technician at PS Lightwave in Houston, aiming for SOC analyst roles. CompTIA Security+, Network+, A+, and Azure Fundamentals.">
+  <meta property="og:title" content="Ryan Hamerly | Network Operations | Aspiring SOC Analyst">
+  <meta property="og:description" content="Tier II NOC technician at PS Lightwave in Houston, seeking SOC analyst roles.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ryomasly.github.io/RyanHamerly/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/ibm-plex-serif-normal-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ryan Hamerly",
+    "email": "mailto:ryanthamerly@gmail.com",
+    "jobTitle": "Tier II NOC Technician",
+    "url": "https://ryomasly.github.io/RyanHamerly/",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PS Lightwave"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/ryan-hamerly",
+      "https://github.com/Ryomasly"
+    ]
+  }
+  </script>
+  <script>document.documentElement.classList.add("js");</script>
 </head>
-<body id="top">
-
-<header>
-    <h1>Ryan Hamerly</h1>
-    <h4>Updated: February 12th 2026</h4>
-    <nav>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Ryan Hamerly</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label visually-hidden">Open menu</span>
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Sections">
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
         <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#achievements">Achievements</a>
         <a href="#contact">Contact</a>
-    </nav>
-</header>
+      </nav>
+    </div>
+  </header>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>Hello, my name is Ryan Hamerly, an enthusiastic IT professional driven by curiosity and a passion for technology. I'm dedicated to expanding my expertise through active pursuit of CompTIA certifications, alongside developing practical projects to enhance my technical skills. My goal is to contribute effectively to dynamic teams by leveraging my growing knowledge and hands-on experience.</p>
-</section>
+  <main id="content" tabindex="-1">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Houston, TX</p>
+          <h1>Ryan Hamerly</h1>
+          <p class="role">Network Operations | Aspiring SOC Analyst</p>
+          <p class="summary">Tier II NOC technician at PS Lightwave in Houston, supporting a 24/7/365 data center and a 5,000+ mile fiber network for enterprise, municipal, and school district clients. Seeking SOC analyst roles.</p>
+          <div class="actions">
+            <!-- Resume file: assets/resume/Ryan-Hamerly-Resume.pdf -->
+            <a class="button primary" href="assets/resume/Ryan-Hamerly-Resume.pdf" download="Ryan-Hamerly-Resume.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v11"></path>
+                <path d="M7 11l5 5 5-5"></path>
+                <path d="M5 19h14"></path>
+              </svg>
+              Download resume
+            </a>
+            <a class="button ghost" href="mailto:ryanthamerly@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3.5" y="5.5" width="17" height="13" rx="1.5"></rect>
+                <path d="M4 7l8 6 8-6"></path>
+              </svg>
+              Email Ryan
+            </a>
+          </div>
+          <p class="hero-links">
+            <a href="https://www.linkedin.com/in/ryan-hamerly" rel="me noopener noreferrer" target="_blank">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a href="https://github.com/Ryomasly" rel="me noopener noreferrer" target="_blank">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </p>
+        </div>
+        <aside class="status-card" aria-label="Current snapshot">
+          <p class="kicker">Current</p>
+          <dl>
+            <div>
+              <dt>Role</dt>
+              <dd>Tier II NOC Technician</dd>
+            </div>
+            <div>
+              <dt>Employer</dt>
+              <dd>PS Lightwave</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Houston, TX</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>SOC analyst roles</dd>
+            </div>
+            <div>
+              <dt>Credentials</dt>
+              <dd>8 earned, 1 in progress</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
 
-<section id="skills">
-    <h2>Certifications</h2>
-        <h3>Obtained</h3>
-            <ul>
-                <li>Microsoft Certifications: Azure Fundamentals (7/11/2025)</li>
-                <li>Microsoft Certifications: AI Fundamentals (7/30/2025)</li>
-                <li>CompTIA A+ (8/29/2025)</li>
-                <li>CompTIA Network+ (10/5/2025)</li>
-                <li>CompTIA IT Operations Specialist (10/5/2025)</li>
-                <li>CompTIA Security+ (11/16/2025)</li>
-                <li>CompTIA Secure Infrastructure Specialist (11/16/2025)</li>
-                <li>Linux Professional Institute - Linux Essentials Certificate(1/4/2025)</li>
+    <section class="block" id="about">
+      <div class="wrap about-grid">
+        <div class="prose reveal">
+          <h2>About</h2>
+          <p>Hello, my name is Ryan Hamerly, an enthusiastic IT professional driven by curiosity and a passion for technology. I'm dedicated to expanding my expertise through active pursuit of CompTIA certifications, alongside developing practical projects to enhance my technical skills. My goal is to contribute effectively to dynamic teams by leveraging my growing knowledge and hands-on experience.</p>
+          <p>CompTIA A+, Network+, and Security+ are earned, along with the other credentials below. Juniper JNCIA-Junos (JN0-106) is in progress. The Tier II NOC role at PS Lightwave began in November 2025.</p>
+        </div>
+        <aside class="panel reveal" aria-labelledby="goals-title">
+          <h3 id="goals-title">Goals</h3>
+          <p class="meta">Stated on the previous site.</p>
+          <ul>
+            <li>Continue to learn networking concepts to fit my current role as NOC Technician.</li>
+            <li>Extreme Networks Associate Certification.</li>
+            <li>Finish earning my degree.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="block" id="certifications">
+      <div class="wrap">
+        <h2>Certifications</h2>
+        <p class="lede">Eight certifications are earned. Juniper JNCIA-Junos (JN0-106) is in progress. Every earned certification uses its badge. JNCIA-Junos stays a text card until that exam is finished. Dates are the ones published on the previous site.</p>
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/lpi-linux-essentials.png" width="2048" height="2048" alt="Linux Professional Institute Linux Essentials certification badge. Earned January 4, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">Linux Professional Institute</p>
+              <h3>Linux Essentials</h3>
+              <p class="cert-date">Earned <time datetime="2025-01-04">January 4, 2025</time></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/microsoft-azure-fundamentals.svg" width="300" height="300" alt="Microsoft Certified Fundamentals badge for Azure Fundamentals, earned July 11, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">Microsoft</p>
+              <h3>Azure Fundamentals</h3>
+              <p class="cert-date">Earned <time datetime="2025-07-11">July 11, 2025</time></p>
+              <p class="cert-verify"><a href="https://learn.microsoft.com/en-us/users/ryanth/credentials/985b4619be757c69" rel="noopener noreferrer" target="_blank">Verify<span class="visually-hidden"> Azure Fundamentals credential (opens in a new tab)</span></a></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/microsoft-azure-ai-fundamentals.svg" width="300" height="300" alt="Microsoft Certified Fundamentals badge for Azure AI Fundamentals, earned July 30, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">Microsoft</p>
+              <h3>Azure AI Fundamentals</h3>
+              <p class="cert-date">Earned <time datetime="2025-07-30">July 30, 2025</time></p>
+              <p class="cert-verify"><a href="https://learn.microsoft.com/api/credentials/share/en-us/RyanTH/A2773081222B4C1?sharingId=FC107085165650B2" rel="noopener noreferrer" target="_blank">Verify<span class="visually-hidden"> Azure AI Fundamentals credential (opens in a new tab)</span></a></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/comptia-a-plus.svg" width="150" height="150" alt="CompTIA A+ certification badge. Earned August 29, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">CompTIA</p>
+              <h3>A+</h3>
+              <p class="cert-date">Earned <time datetime="2025-08-29">August 29, 2025</time></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/comptia-network-plus.svg" width="150" height="150" alt="CompTIA Network+ certification badge. Earned October 5, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">CompTIA</p>
+              <h3>Network+</h3>
+              <p class="cert-date">Earned <time datetime="2025-10-05">October 5, 2025</time></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/comptia-cios-it-operations-specialist.png" width="600" height="600" alt="CompTIA IT Operations Specialist certification badge. Earned October 5, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">CompTIA</p>
+              <h3>IT Operations Specialist</h3>
+              <p class="cert-date">Earned <time datetime="2025-10-05">October 5, 2025</time></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/comptia-security-plus.svg" width="150" height="150" alt="CompTIA Security+ certification badge. Earned November 16, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">CompTIA</p>
+              <h3>Security+</h3>
+              <p class="cert-date">Earned <time datetime="2025-11-16">November 16, 2025</time></p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-media">
+              <img src="assets/certs/comptia-csis-secure-infrastructure-specialist.png" width="600" height="600" alt="CompTIA Secure Infrastructure Specialist certification badge. Earned November 16, 2025.">
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">CompTIA</p>
+              <h3>Secure Infrastructure Specialist</h3>
+              <p class="cert-date">Earned <time datetime="2025-11-16">November 16, 2025</time></p>
+            </div>
+          </article>
+
+          <article class="cert-card is-progress reveal">
+            <!-- Image slot: assets/certs/juniper-jncia-junos.svg — replace the text block below with an img when the badge is ready. -->
+            <div class="cert-media">
+              <div class="cert-text">
+                <p class="mark">In progress</p>
+                <p class="title">JNCIA-Junos</p>
+              </div>
+            </div>
+            <div class="cert-body">
+              <p class="cert-issuer">Juniper</p>
+              <h3>JNCIA-Junos (JN0-106)</h3>
+              <p class="cert-date"><span class="status-pill">In progress</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <div class="jobs">
+          <article class="job reveal">
+            <p class="when"><time datetime="2025-11">Nov 2025</time> – Present</p>
+            <div>
+              <h3>Tier II NOC Technician</h3>
+              <p class="where">PS Lightwave · Houston, TX</p>
+              <p>The NOC supports a 24/7/365 data center for an ISP serving enterprise, municipal, and school district clients across a 5,000+ mile fiber network.</p>
+              <ul>
+                <li>Ticket triage prioritized by impact and SLA requirements, including customer support on the queue.</li>
+                <li>Network monitoring with SNMPc and Zabbix.</li>
+                <li>Layer 1 and Layer 2 troubleshooting: power, light levels, interface errors, and traffic analysis.</li>
+                <li>Extreme, Juniper, and Ciena equipment via Telnet and SSH.</li>
+                <li>Coordination with field technicians and customers to restore service.</li>
+              </ul>
+              <aside class="team" aria-label="PS Lightwave NOC team statistics">
+                <p class="team-label">PS Lightwave NOC team</p>
+                <ul class="team-stats">
+                  <li>
+                    <span class="stat"></span>
+                    <span class="stat-label"></span>
+                  </li>
+                  <li>
+                    <span class="stat"></span>
+                    <span class="stat-label"></span>
+                  </li>
+                  <li>
+                    <span class="stat"></span>
+                    <span class="stat-label"></span>
+                  </li>
+                </ul>
+                <p class="fine">Team-level figures for the NOC team Ryan is part of. They are not individual performance numbers.</p>
+              </aside>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <p class="when"><time datetime="2020">2020</time> – <time datetime="2025">2025</time></p>
+            <div>
+              <h3>IT Support Freelancer</h3>
+              <p class="where">Houston, TX · Various clients</p>
+              <p>Freelance IT support, onsite and remote through TeamViewer. Windows support, LAN setup, and software installs. Hardware, driver, and connectivity troubleshooting, including guiding non-technical users. Also built and upgraded custom PCs, removed malware, educated clients on security best practices, and worked network and system issues.</p>
+            </div>
+          </article>
+
+          <p class="lede">The previous site listed the next three roles without dates or locations.</p>
+
+          <article class="job job-undated reveal">
+            <div>
+              <h3>Construction &amp; Repair Technician</h3>
+              <p class="where">Hamerstien Construction</p>
+              <p>Executed electrical work, tiling, painting, plumbing, and general repairs, demonstrating strong attention to detail and adaptability.</p>
+            </div>
+          </article>
+
+          <article class="job job-undated reveal">
+            <div>
+              <h3>Light Rail Operator</h3>
+              <p class="where">Metropolitan Transit Authority</p>
+              <p>Communicated with passengers, provided information, and answered questions. Troubleshot vehicle operational issues and restored functionality. Reported delays, mechanical problems, and emergencies via radio. Maintained schedules by operating vehicles safely and on time.</p>
+            </div>
+          </article>
+
+          <article class="job job-undated reveal">
+            <div>
+              <h3>Chemical Technician Intern</h3>
+              <p class="where">Rice University</p>
+              <p>Set up and conducted chemical experiments and analyses using chromatography, spectroscopy, and microscopy. Wrote technical reports and prepared charts to document results. Compiled and interpreted test data. Maintained and sterilized laboratory instruments.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="lede">Linux is listed at a basic familiarity level. The other items are named skills, without a separate proficiency rating.</p>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <h3>Security &amp; Monitoring</h3>
+            <ul class="chips">
+              <li>SIEM</li>
+              <li>Wireshark</li>
+              <li>Zabbix</li>
+              <li>SNMPc</li>
+              <li>Malware removal</li>
             </ul>
-    <h2>Skills</h2>
-        <ul>
-            <li>Remote Support(SSH, Telnet, Teamviewer)</li>
-            <li>Desktop & Laptop Troubleshooting</li>
-            <li>Windows OS installation</li>
-            <li>Microsoft Server Manager</li>
-            <li>Network Geo Mapping(OSPinsight)</li>
-            <li>Network configuration (switches, routers, printers, peripherals)</li>
-            <li>Network management and monitoring tools (SNMPc, Zabbix, Wireshark)</li>
-            <li>Linux basic familiarity (Unbuntu, CentOS)</li>
-            <li>Ticketing system(Connectwise)</li>
-            <li>VPN (NordVPN, Proton, Surfshark)</li>
-            <li>Backup and recovery</li>
-            <li>AI prompt engineering experience(chatGPT, Grok)</li>
-            <li>Built custom PC</li>
-            <li>Malware removal</li>
-            <li>Customer support</li>
-            <li>Setting up Azure virtual machines, containers, and other virtual assets</li>
-            <li>Computer hardware assembly & repair</li>
-            <li>Programming Langauges: HTML, CSS, C++, SQL, Python</li>
-            <li>Switches(Extreme, Juniper, Ciena)</li>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Networking</h3>
+            <ul class="chips">
+              <li>TCP/IP</li>
+              <li>DNS</li>
+              <li>DHCP</li>
+              <li>NAT</li>
+              <li>VLAN</li>
+              <li>VPN (NordVPN, Proton, Surfshark)</li>
+              <li>Telnet / SSH</li>
+              <li>Network configuration (switches, routers, printers, peripherals)</li>
+              <li>Network geo mapping (OSPinsight)</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Systems &amp; Cloud</h3>
+            <ul class="chips">
+              <li>Windows 10/11</li>
+              <li>Windows Server</li>
+              <li>Microsoft Server Manager</li>
+              <li>Active Directory</li>
+              <li>Azure virtual machines, containers, and other virtual assets</li>
+              <li>Hyper-V</li>
+              <li>Linux (Ubuntu, CentOS) — basic familiarity</li>
+              <li>Windows OS installation</li>
+              <li>Desktop and laptop troubleshooting</li>
+              <li>Computer hardware assembly and repair</li>
+              <li>Custom PC builds</li>
+              <li>Backup and recovery</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Tools</h3>
+            <ul class="chips">
+              <li>ConnectWise</li>
+              <li>TeamViewer</li>
+              <li>Extreme</li>
+              <li>Juniper</li>
+              <li>Ciena</li>
+              <li>AI prompt engineering (ChatGPT, Grok)</li>
+              <li>Customer support</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Development</h3>
+            <p>Programming languages named on the previous site.</p>
+            <ul class="chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>C++</li>
+              <li>SQL</li>
+              <li>Python</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="lede">The only public repository on github.com/Ryomasly is the personal site. Separate project write-ups were not part of that site.</p>
+        <article class="project-card reveal">
+          <h3>RyanHamerly personal site</h3>
+          <p class="meta">Public repository · created April 29, 2025</p>
+          <p>GitHub describes it as “Website to give more in depth look into my personal background.” As of the February 12, 2026 update, the repository was a single HTML page at ryomasly.github.io/RyanHamerly.</p>
+          <p class="project-links">
+            <a href="https://github.com/Ryomasly/RyanHamerly" rel="noopener noreferrer" target="_blank">Repository<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="education">
+      <div class="wrap">
+        <h2>Education</h2>
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <h3>MyComputerCareer</h3>
+            <p class="where">Sugar Land, TX · Information Technology Security and Administration Program</p>
+            <p class="meta"><time datetime="2025-05">May 2025</time> – <time datetime="2025-12">December 2025</time> · GPA 4.0</p>
+            <p>The program included CompTIA A+, Network+, and Security+; Microsoft Azure Fundamentals and Azure AI Fundamentals; and the Linux Professional Institute Linux Essentials certification.</p>
+          </article>
+          <article class="edu-card reveal">
+            <h3>University of Houston–Downtown</h3>
+            <p class="where">Sciences &amp; Technology undergraduate program · computer science coursework</p>
+            <p class="meta">87 hours completed · <time datetime="2016">2016</time>–<time datetime="2020">2020</time></p>
+            <p>Dean’s List: Fall 2017 and Spring 2018.</p>
+            <ul class="course-list">
+              <li>Introduction to Computer Science with C++ (CS 1410)</li>
+              <li>Introduction to Computing with Python (CS 1311)</li>
+              <li>Data Structures &amp; Algorithms (CS 2410)</li>
+              <li>Digital Logic (CS 2302)</li>
+              <li>Calculus II (MATH 2402)</li>
+              <li>Database Systems (CS 4318)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="achievements">
+      <div class="wrap reveal">
+        <h2>Achievements</h2>
+        <ul class="plain-list">
+          <li><strong>Founder &amp; President, UHD League of Legends Club (2019–2021).</strong> Membership grew to 20, managed varsity and JV teams, and registered with the Riot Collegiate Program.</li>
+          <li><strong>GGLeague Summer 2020 Champion.</strong> Led the varsity team to victory in a national collegiate tournament.</li>
+          <li><strong>Early Technical Award.</strong> Recognized upon high school graduation for distinction in the Computer Academy program, mastering HTML, CSS, Adobe Creative Suite, and basic Flash scripting.</li>
         </ul>
-        <h2>Future Career Goals</h2>
-            <ul>
-                <li>Continue to learn networking concepts to fit my current role as NOC Technician.</li>
-                <li>Extreme Networks Associate Certification</li>
-                <li>Finish earning my degree</li>
-            </ul>
-</section>
+      </div>
+    </section>
 
-<section id="education">
-    <h2>Education</h2>    
-    <p><strong>MyComputerCareer - Sugar Land</strong> | Information Technology Security and Administration Program</p>
-    <p>May 2025 - December 2025 | GPA: 4.0</p>
-    <ul>
-        <li>CompTIA A+, Network+, and Security+ </li>
-        <li>Microsoft Certifications: Azure Fundamentals, AI Fundamentals </li>
-        <li>Linux Professional Institute: Linux Essentials certification </li>
-    </ul>
-    <p><strong>University of Houston-Downtown</strong>, Sciences & Technology Undergraduate Program - 87 Hours completed</p>
-    <p>Dean's List: Fall 2017 & Spring 2018</p>
-    <ul>
-        <li>Introduction to Computer Science with C++ (CS 1410)</li>
-        <li>Introduction to Computing with Python (CS 1311)</li>
-        <li>Data Structures & Algorithms (CS 2410)</li>
-        <li>Digital Logic (CS 2302)</li>
-        <li>Calculus II (MATH 2402)</li>
-        <li>Database Systems (CS 4318)</li>
-    </ul>
+    <section class="block" id="contact">
+      <div class="wrap reveal">
+        <h2>Contact</h2>
+        <p class="lede">Email and LinkedIn are the ways to get in touch.</p>
+        <ul class="contact-list">
+          <li>
+            <span>Email</span>
+            <a href="mailto:ryanthamerly@gmail.com">ryanthamerly@gmail.com</a>
+          </li>
+          <li>
+            <span>LinkedIn</span>
+            <a href="https://www.linkedin.com/in/ryan-hamerly" rel="me noopener noreferrer" target="_blank">linkedin.com/in/ryan-hamerly<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+          <li>
+            <span>GitHub</span>
+            <a href="https://github.com/Ryomasly" rel="me noopener noreferrer" target="_blank">github.com/Ryomasly<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+        </ul>
+        <!-- Resume file: assets/resume/Ryan-Hamerly-Resume.pdf -->
+        <a class="button primary" href="assets/resume/Ryan-Hamerly-Resume.pdf" download="Ryan-Hamerly-Resume.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4v11"></path>
+            <path d="M7 11l5 5 5-5"></path>
+            <path d="M5 19h14"></path>
+          </svg>
+          Download resume
+        </a>
+      </div>
+    </section>
+  </main>
 
-</section>
-
-<section id="experience">
-    <h2>Work Experience</h2>
-    <p><strong>Network Operations Center (NOC) Technician - Tier II</strong> — PS Lightwave (November 2025 - Current)<br>
-    Monitoring networks with SNMPc and Zabbix, customer support, SSH and telnet switches extreme and juniper and ciena, managed tickets, and coordinated with field technicians, to troubleshoot network issue.
-    </p>         
-    <p><strong>IT Support Freelancer</strong> — Various Clients<br>
-    Provided comprehensive IT support both onsite and remotely via TeamViewer; built and upgraded custom PCs; performed hardware and software installations; removed malware; educated clients on security best practices; and troubleshooted network and system issues to ensure smooth operations.
-    </p>
-    <p><strong>Construction & Repair Technician</strong> — Hamerstien Construction<br>
-    Executed electrical work, tiling, painting, plumbing, and general repairs, demonstrating strong attention to detail and adaptability.
-    </p>
-    <p><strong>Light Rail Operator</strong> — Metropolitan Transit Authority<br>
-    Communicated with passengers, provided information and answered questions; troubleshooted vehicle operational issues and restored functionality; reported delays, mechanical problems, and emergencies via radio; and maintained schedules by operating vehicles safely and on time.
-    </p>
-    <p><strong>Chemical Technician Intern</strong> — Rice University<br>
-    Set up and conducted chemical experiments and analyses using chromatography, spectroscopy, and microscopy; wrote technical reports and prepared charts to document results; compiled and interpreted test data; and maintained and sterilized laboratory instruments.
-    </p>
-</section>
-
-<section id="achievements">
-    <h2>Achievements & Leadership</h2>
-    <ul>
-        <li><strong>Founder & President</strong>, UHD League of Legends Club (2019–2021): Membership grew to 20, managed varsity & JV teams, and registered with Riot Collegiate Program.</li>
-        <li><strong>GGLeague Summer 2020 Champion</strong>: Led varsity team to victory in national collegiate tournament.</li>
-        <li><strong>Early Technical Award</strong>: Recognized upon high school graduation for distinction in the Computer Academy program, mastering HTML, CSS, Adobe Creative Suite, and basic Flash scripting.</li>
-    </ul>
-</section>
-
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:ryanthamerly@gmail.com">ryanthamerly@gmail.com</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/ryan-hamerly" target="_blank">linkedin.com/in/ryan-hamerly</a></p>
-</section>
-
-<div class="back-to-top">
-    <a href="#top">Back to Top</a>
-</div>
-
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Ryan Hamerly · Houston, TX</p>
+      <p><a href="mailto:ryanthamerly@gmail.com">ryanthamerly@gmail.com</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
